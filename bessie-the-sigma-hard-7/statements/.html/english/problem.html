@@ -1,0 +1,23 @@
+<HTML><HEAD><META http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <META content="no-cache" http-equiv="pragma">
+    <META content="-1" http-equiv="expires">
+    <META content="text/html;charset=UTF-8" http-equiv="content-type">
+    <LINK href="problem-statement.css" rel="stylesheet" type="text/css">
+    <TITLE>Cookie Monster is Sigma (Hard Version)</TITLE>
+    <SCRIPT type="text/x-mathjax-config">
+        MathJax.Hub.Config({
+          tex2jax: {inlineMath: [['$$$','$$$']], displayMath: [['$$$$$$','$$$$$$']]}
+        });
+        </SCRIPT>
+        <SCRIPT async="" src="https://polygon.codeforces.com/lib/MathJax/MathJax.js?config=TeX-MML-AM_CHTML" type="text/javascript">
+    </SCRIPT>
+</HEAD><BODY>
+    <DIV class="problem-statement"><DIV class="header"><DIV class="title">Cookie Monster is Sigma (Hard Version)</DIV><DIV class="time-limit"><DIV class="property-title">time limit per test</DIV>2 seconds</DIV><DIV class="memory-limit"><DIV class="property-title">memory limit per test</DIV>256 megabytes</DIV><DIV class="input-file input-standard"><DIV class="property-title">input</DIV>standard input</DIV><DIV class="output-file output-standard"><DIV class="property-title">output</DIV>standard output</DIV></DIV><DIV class="legend"><P><SPAN class="tex-font-style-bf">This is the hard version of the problem. The only differences between the two versions are the constraints on $$$n$$$ and $$$k$$$ as well as the time limit.</SPAN></P><P>At the annual Monster Convention, there are $$$n$$$ monsters present numbered from $$$1$$$ to $$$n$$$, with Cookie Monster assigned number $$$n$$$. These monsters convene at a circular table with $$$n$$$ seats. Given a value of $$$k$$$, a monster is considered <SPAN class="tex-font-style-it">mogged</SPAN> if another monster assigned a higher number is sitting up to $$$k$$$ seats away. </P><P>If the $$$n$$$ monsters randomly sit in one of the $$$n$$$ seats such that no two monsters share a seat, find the probability, modulo $$$998\,244\,353$$$, that every monster except Cookie Monster is <SPAN class="tex-font-style-it">mogged</SPAN>, making Cookie Monster the Sigma.</P></DIV><P></P><P></P><DIV class="input-specification"><DIV class="section-title">Input</DIV><P></P><P>The first line of the input contains integers $$$n$$$ and $$$k$$$ ($$$1 \le k &lt; n \le 10^5$$$).</P></DIV><P></P><P></P><DIV class="output-specification"><DIV class="section-title">Output</DIV><P></P><P>Output the probability of every monster except Cookie Monster being <SPAN class="tex-font-style-it">mogged</SPAN>, modulo $$$998\,244\,353$$$.</P><P>Formally, let $$$M = 998\,244\,353$$$. It can be shown that the answer can be expressed as an irreducible fraction $$$\frac{p}{q}$$$, where $$$p$$$ and $$$q$$$ are integers and $$$q \ne 0 \mod M$$$. Output the integer equal to $$$p \times q^{-1} \mod M$$$.</P></DIV><P></P><P></P><DIV class="sample-tests"><DIV class="section-title">Examples</DIV><P></P><P></P><DIV class="sample-test"><DIV class="input"><DIV class="title">Input</DIV><PRE class="content" data-content="4 1
+">
+<DIV class="test-example-line test-example-line-even test-example-line-0">4 1</DIV></PRE></DIV><DIV class="output"><DIV class="title">Output</DIV><PRE class="content">
+665496236</PRE></DIV><DIV class="input"><DIV class="title">Input</DIV><PRE class="content" data-content="9 2
+">
+<DIV class="test-example-line test-example-line-even test-example-line-0">9 2</DIV></PRE></DIV><DIV class="output"><DIV class="title">Output</DIV><PRE class="content">
+748683265</PRE></DIV></DIV></DIV><P></P><P></P><DIV class="note"><DIV class="section-title">Note</DIV><P></P><P>In the first test case, the answer is $$$\frac{2}{3}$$$ as the only arrangement where a monster avoids being <SPAN class="tex-font-style-it">mogged</SPAN> is when Cookie Monster and monster number $$$3$$$ are in opposite seats.</P><P>In the second test case, the answer is $$$\frac{1}{4}$$$.</P></DIV></DIV><P></P><P>  </P>
+
+</BODY></HTML>

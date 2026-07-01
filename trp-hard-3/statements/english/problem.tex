@@ -1,0 +1,27 @@
+\begin{problem}{The Ross Program}{standard input}{standard output}{1 second}{256 megabytes}
+
+Cookie Monster and Elmo are playing a game on an $8 \times 8$ chessboard, but Cookie Monster is a prolific fraudster with a fake CS degree from MIT. The game is too hard for him, so Cookie Monster probably plans to cheat using a hidden vibrating device, but before this, he needs your help.
+
+On each square of the board is a number $a_{ij}$. With one move, either player can increase the value of a single square $a_{ij}$ by $2$. First, Cookie Monster performs no more than $x$ moves on the board. Second, Elmo performs no more than $y$ moves on the board.
+
+At the end of each of their turns, Cookie Monster's score is the number of $a_{ij}$ that are prime. Cookie Monster wants to maximize his score, while Elmo wants to minimize it. Determine the maximum score Cookie Monster can attain.
+
+\InputFile
+The first line will contain two integers $x$ and $y$ ($0 \le x, y \le 64$).
+
+The following $8$ lines will each contain $8$ integers $a_{ij}$ ($2 \le a_{ij} \le 10^{18}$).
+
+\OutputFile
+Output a single integer, the maximum possible attainable score for Ross if both players act optimally.
+
+\Example
+
+\begin{example}
+\exmpfile{example.01}{example.01.a}%
+\end{example}
+
+\Note
+There are $9$ valid numbers between $1$ and $64$ and exactly $8$ other numbers that are two away from a valid number. Cookie Monster can use his $8$ available moves to make these numbers valid, and Elmo will use his $8$ moves to remove some $8$ of them, leaving $9$ remaining.
+
+\end{problem}
+

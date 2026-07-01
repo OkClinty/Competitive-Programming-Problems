@@ -1,0 +1,31 @@
+\begin{problem}{Trolley Problem}{standard input}{standard output}{1 second}{256 megabytes}
+
+A runaway trolley is barreling through the tracks! There are $n$ special points along its path; point $1$ is its starting location, and all other points numbered $2$ to $n$ are either track intersections or deadends. The deadends will stop the trolley, while at each intersection, there's somebody at the lever who decides which path the trolley will swerve. There are exactly $n - 1$ track segments connecting each special point. The trolley cannot cross the same tracks twice, and the train tracks contain no cycles.
+
+Unfortunately, Avnith finally snapped, and he tied down a certain number of innocent civilians between the tracks connecting each special point. Unsure of the outcome, $q$ of the potential victims' families come to you to ask about how many outcomes leave more than $x$ number of tied down civilians alive. As a proud beacon of truth and honesty, you must answer each of their queries.
+
+\InputFile
+The first line of input contains integer $n$ ($1 \le n \le 10^5$), the number of special points.
+
+The next $n - 1$ lines contain three integers, $a$, $b$, and $c$ ($1 \le a$, $b \le n$, $0 \le c \le 10^9$), the two special points connected by each track segment and the number of people tied down along its path.
+
+The next line of input contains integer $q$ ($1 \le q \le 10^5$), the number of queries.
+
+The final $q$ lines contain one integer $x$ ($1 \le x \le 10^{14}$), one of the families' queries.
+
+\OutputFile
+Print $q$ lines each containing $y$, the number of possibilities which leave more than $x$ number of tied down civilians alive.
+
+\Example
+
+\begin{example}
+\exmpfile{example.01}{example.01.a}%
+\end{example}
+
+\Note
+In the example, special points $2$, $4$, and $5$ are deadends, while special point $3$ is an intersection. There are three possible routes the trolley can take, resulting in one of $4$, $5$, or $6$ deaths.
+
+This means out of the $12$ total people tied to the tracks, there are $3$ scenarios where strictly more than $5$ people survive, $1$ where more than $7$ of them survive (with $8$ total survivors), and none where more than $9$ survive.
+
+\end{problem}
+

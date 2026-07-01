@@ -1,0 +1,7 @@
+MUó5
+AAACA
+TTTTG
+3
+A A
+C C
+T A

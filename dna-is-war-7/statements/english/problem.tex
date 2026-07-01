@@ -1,0 +1,29 @@
+\begin{problem}{DNA is War}{standard input}{standard output}{1 second}{256 megabytes}
+
+The elite members of the scientific community continue their competitive day-to-day antics. Lead scientist Jasmine clashes daily against the nefarious Rachel, each fighting tooth and nail to trick the other into failing their scientific experiments.
+
+Jasmine had a DNA sequence $s$ of length $|s|$ numbered from $1$ to $|s|$ which could be described as a string of characters `A', `T', `C', and `G". In order to ruin her experiments, Rachel snuck into her lab and made $n$ changes to her DNA sequence, where the $i$-th had her swap the first $a_i$ characters with the last $a_i$ characters. Luckily, Rachel always writes down her methods, even when sabotaging others, and Jasmine has found her notebook listing each $a_i$ sequentially.
+
+Specifically, for each $j$ from $1$ to $a_i$, Rachel swapped the values of $s_j$ and $s_{|s| - j + 1}$; it is guaranteed that $2a_i \le |s|$. Given the altered DNA sequence string $d$, help Jasmine reconstruct her original sequence $s$.
+
+\InputFile
+The first line contains an integer $n$, the number of changes made ($1 \le n \le 10^5$).
+
+The next line contains string $s$ of length $|s|$ composed of characters from the set {`A', `T', `C', `G'} ($2 \le |s| \le 10^5$).
+
+The third line contains a list of integers $a_1, a_2, \dots, a_n$, each describing a change made by Rachel ($1 \le a_i \le \frac{|s|}{2}$).
+
+\OutputFile
+Output the reconstructed DNA sequence as a string on a single line.
+
+\Example
+
+\begin{example}
+\exmpfile{example.01}{example.01.a}%
+\end{example}
+
+\Note
+In the first test case, if ``GATCTCGA`` was the original DNA string, swapping the first four characters with the last four characters in the first operation, swapping the first character and last character in the second, then performing all additional swaps gives us ``AATTCCGG``.
+
+\end{problem}
+

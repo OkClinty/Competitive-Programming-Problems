@@ -1,0 +1,22 @@
+<HTML><HEAD><META http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <META content="no-cache" http-equiv="pragma">
+    <META content="-1" http-equiv="expires">
+    <META content="text/html;charset=UTF-8" http-equiv="content-type">
+    <LINK href="problem-statement.css" rel="stylesheet" type="text/css">
+    <TITLE>Cell Ball Run</TITLE>
+    <SCRIPT type="text/x-mathjax-config">
+        MathJax.Hub.Config({
+          tex2jax: {inlineMath: [['$$$','$$$']], displayMath: [['$$$$$$','$$$$$$']]}
+        });
+        </SCRIPT>
+        <SCRIPT async="" src="https://polygon.codeforces.com/lib/MathJax/MathJax.js?config=TeX-MML-AM_CHTML" type="text/javascript">
+    </SCRIPT>
+</HEAD><BODY>
+    <DIV class="problem-statement"><DIV class="header"><DIV class="title">Cell Ball Run</DIV><DIV class="time-limit"><DIV class="property-title">time limit per test</DIV>1 second</DIV><DIV class="memory-limit"><DIV class="property-title">memory limit per test</DIV>256 megabytes</DIV><DIV class="input-file input-standard"><DIV class="property-title">input</DIV>standard input</DIV><DIV class="output-file output-standard"><DIV class="property-title">output</DIV>standard output</DIV></DIV><DIV class="legend"><P>In the epithelial tissue, the world's greatest competition is about to begin. Thousands of cells line up in a densely-packed sheet stacked over six hundred nanometers thick for a chance to line Dr. Vijayram's internal organs. Cells will have to endure grueling conditions, so each cell must be as fit as possible, as well as ensure its neighbors are as fit as possible.</P><P>There are $$$n$$$ cells arranged in a line, where the $$$i$$$-th cell has a fitness score of $$$a_i$$$. The $$$i$$$-th cell can observe the $$$(i + 1)$$$-th cell (if it exists), and will induce apoptosis in its neighbor if $$$a_i  \gt  a_{i + 1}$$$, which is bad.</P><P>The $$$\Sigma$$$ operator allows Dr. Vijayram to combine the contiguous subarray of cells with indices $$$l, l + 1, \dots, r$$$ into a single cell, such that its new fitness score is $$$\sum\limits_{i=l}^{r} a_i$$$. Dr. Vijayram wants to perform some (possibly none) $$$\Sigma$$$ operations so that the array $$$a$$$ is an increasing sequence after performing all operations. Determine the maximum possible final length of the array $$$a$$$.</P></DIV><P></P><P></P><DIV class="input-specification"><DIV class="section-title">Input</DIV><P></P><P>The first line contains $$$n$$$, the number of cells ($$$2 \le n \le 10^5$$$).</P><P>The second line contains $$$n$$$ integers $$$a_i$$$, the fitness scores of each cell ($$$1 \le a_i \le 10^9$$$).</P></DIV><P></P><P></P><DIV class="output-specification"><DIV class="section-title">Output</DIV><P></P><P>Return a single integer, the maximum possible final length of array $$$a$$$ such that $$$a$$$ is increasing after performing a series of $$$\Sigma$$$ operations.</P></DIV><P></P><P></P><DIV class="sample-tests"><DIV class="section-title">Example</DIV><P></P><P></P><DIV class="sample-test"><DIV class="input"><DIV class="title">Input</DIV><PRE class="content" data-content="5
+3 1 4 1 5
+">
+<DIV class="test-example-line test-example-line-even test-example-line-0">5</DIV><DIV class="test-example-line test-example-line-even test-example-line-0">3 1 4 1 5</DIV></PRE></DIV><DIV class="output"><DIV class="title">Output</DIV><PRE class="content">
+3
+</PRE></DIV></DIV></DIV></DIV><P></P><P>  </P>
+
+</BODY></HTML>

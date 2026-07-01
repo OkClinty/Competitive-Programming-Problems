@@ -1,0 +1,5 @@
+MUó5
+ATCGG
+TAGCC
+1
+C G

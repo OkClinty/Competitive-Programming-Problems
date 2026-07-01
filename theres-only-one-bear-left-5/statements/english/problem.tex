@@ -1,0 +1,33 @@
+\begin{problem}{There's Only One Bear Left}{standard input}{standard output}{1 second}{256 megabytes}
+
+All of the world leaders on Earth are under Dr. Morimoto's control, and when they meet tomorrow in special session, he shall be voted `Master of the World.' His plan is foolproof, but just in case, he plans to eliminate the only organism capable of resisting him: the tardigrade, also known as the water bear.
+
+The $n$ water bears know that Dr. Morimoto will try to kill them by increasing the temperature in their environments, but they've got a secret weapon: their cryptobiotic `tun' state. By suspending their metabolism and forming a desiccated cyst, they become highly resistant to extreme temperatures, allowing the $i$-th water bear to withstand up to $h_i$ degrees Celsius.
+
+Each water bear is located at position $(x_i, y_i)$. The water bears know that Dr. Morimoto can cause temperature increases $q$ times, with the $j$-th increase heating up the rectangle with lower left vertex $(a_j, b_j)$ and upper right vertex $(c_j, d_j)$ by some number of degrees Celsius. However, the value of this temperature increase is unknown to them, so the water bears are curious about, for each $w$ from $1$ to $n$, the value of $m$, the number of possible positive integer $t$ temperature increases that'll leave exactly $w$ water bears alive.
+
+\InputFile
+The first line will contain integers $n$ and $q$, the number of water bears and temperature increases, respectively $(1 \le n, q \le 10^5)$.
+
+The next $n$ lines will contain integers $x_i$, $y_i$, and $h_i$, the coordinates of the $i$-th water bear $(0 \le x_i, y_i \le 2 * 10^3)$ and the health of the $i$-th water bear $(1 \le h_i \le 10^9)$.
+
+The following $q$ lines will contain integers $a_j$, $b_j$, $c_j$, and $d_j$, the coordinates of the lower left and upper right vertices of the heated rectangle $(0 \le a_i, b_i, c_i, d_i \le 2 * 10^3, a_i < c_i, b_i < d_i)$.
+
+\OutputFile
+For each $w$ from $1$ to $n$ in increasing order, output one integer per line denoting $m$, the number of valid $t$ that'll leave exactly $w$ water bears alive.
+
+\Example
+
+\begin{example}
+\exmpfile{example.01}{example.01.a}%
+\end{example}
+
+\Note
+The first water bear is covered by exactly one rectangle, while the other two are covered by exactly two. With a temperature of 2, only the second water bear dies, while a temperature of 1 would leave all water bears alive.
+
+\begin{center}
+\includegraphics{image.png}
+\end{center}
+
+\end{problem}
+

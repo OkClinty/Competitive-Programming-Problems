@@ -1,0 +1,17 @@
+<HTML><HEAD><META http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <META content="no-cache" http-equiv="pragma">
+    <META content="-1" http-equiv="expires">
+    <META content="text/html;charset=UTF-8" http-equiv="content-type">
+    <LINK href="problem-statement.css" rel="stylesheet" type="text/css">
+    <TITLE>Presidential Debate</TITLE>
+    <SCRIPT type="text/x-mathjax-config">
+        MathJax.Hub.Config({
+          tex2jax: {inlineMath: [['$$$','$$$']], displayMath: [['$$$$$$','$$$$$$']]}
+        });
+        </SCRIPT>
+        <SCRIPT async="" src="https://polygon.codeforces.com/lib/MathJax/MathJax.js?config=TeX-MML-AM_CHTML" type="text/javascript">
+    </SCRIPT>
+</HEAD><BODY>
+    <DIV class="problem-statement"><DIV class="header"><DIV class="title">Presidential Debate</DIV><DIV class="time-limit"><DIV class="property-title">time limit per test</DIV>1 second</DIV><DIV class="memory-limit"><DIV class="property-title">memory limit per test</DIV>256 megabytes</DIV><DIV class="input-file input-standard"><DIV class="property-title">input</DIV>standard input</DIV><DIV class="output-file output-standard"><DIV class="property-title">output</DIV>standard output</DIV></DIV><DIV class="legend"><P>Harry and Trudy are in a heated presidential debate, and you're the moderator. The debate is $$$n$$$ minutes long, and you know the following information for each minute: whether Harry can speak and whether Trudy can speak. Thus, the $$$i$$$-th minute has four possible options:</P><P>1. Harry and Trudy both cannot speak. 2. Only Harry can speak. 3. Only Trudy can speak. 4. Both Harry and Trudy can speak.</P><P>During each minute, either nobody will speak or exactly one of the candidates (who can speak) will speak. As moderator, you want to find the minimum number of minutes where nobody speaks. The limitation, however, is that you don't want the same person to speak on two consecutive days, so neither Harry nor Trudy can't speak twice in a row.</P></DIV><P></P><P></P><DIV class="input-specification"><DIV class="section-title">Input</DIV><P></P><P>The first line contains a positive integer $$$n$$$ ($$$1 \le n \le 100$$$) - the length of the debate in minutes.</P><P>The second line contains the sequence of integers $$$a_1$$$, $$$a_2$$$, ..., $$$a_n$$$ ($$$0 \le a_i \le 3$$$) separated by space, where:</P><P>$$$a_i$$$ equals $$$0$$$, on the $$$i$$$-th minute of the debate, Harry and Trudy both cannot speak. $$$a_i$$$ equals $$$1$$$, on the $$$i$$$-th minute of the debate, only Harry can speak. $$$a_i$$$ equals $$$2$$$, on the $$$i$$$-th minute of the debate, only Trudy can speak. $$$a_i$$$ equals $$$3$$$, on the $$$i$$$-th minute of the debate, both Harry and Trudy can speak.</P></DIV><P></P><P></P><DIV class="output-specification"><DIV class="section-title">Output</DIV><P></P><P>Print the minimum possible number of minutes on which nobody will speak. Recall that neither presidential candidate can speak on any two consecutive minutes.</P></DIV><P></P><P></P><DIV class="note"><DIV class="section-title">Note</DIV><P></P><P>In the first test, Harry can speak on minute 1 and Trucy can speak on minute 3. Thus, they will be silent for only 2 days.</P><P>In the second test, Harry should speak on minutes 1, 3, 5, and 7, and in all other minutes, Trucy should speak. Then, nobody will ever not be speaking.</P><P>In the third test, Harry can speak on either day 1 or 2, where he cannot speak on the other minute because of the limitation. So, 1 minute will be silent.</P></DIV></DIV><P></P><P>  </P>
+
+</BODY></HTML>

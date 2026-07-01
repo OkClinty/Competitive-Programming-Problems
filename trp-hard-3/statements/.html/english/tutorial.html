@@ -1,0 +1,17 @@
+<HTML><HEAD><META http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <META content="no-cache" http-equiv="pragma">
+    <META content="-1" http-equiv="expires">
+    <META content="text/html;charset=UTF-8" http-equiv="content-type">
+    <LINK href="problem-statement.css" rel="stylesheet" type="text/css">
+    <TITLE>The Ross Program</TITLE>
+    <SCRIPT type="text/x-mathjax-config">
+        MathJax.Hub.Config({
+          tex2jax: {inlineMath: [['$$$','$$$']], displayMath: [['$$$$$$','$$$$$$']]}
+        });
+        </SCRIPT>
+        <SCRIPT async="" src="https://polygon.codeforces.com/lib/MathJax/MathJax.js?config=TeX-MML-AM_CHTML" type="text/javascript">
+    </SCRIPT>
+</HEAD><BODY>
+    <DIV class="problem-statement"><DIV class="header"><DIV class="title">The Ross Program</DIV></DIV><DIV class="tutorial"><P>In this variation, a few critical details have been changed. We see that Elmo's can still make a number no longer "valid" in exactly one move using Fermat's Theorem on Sums of Two Squares.</P><P>Using the same logic from the easy variant, and combining our intuition from the aforementioned theorem, our main hurdle is determining quickly whether a very large number is prime. We use the deterministic variant of the Miller Rabin algorithm to overcome this. This algorithm is supported by a binary exponentiation algorithm, as well as utilizes 128-bit integers to avoid overflow with the scale of our grid's values. Besides this, we conduct a greedy and sorting approach as detailed previously.</P></DIV></DIV>   
+
+</BODY></HTML>

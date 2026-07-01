@@ -1,0 +1,26 @@
+<HTML><HEAD><META http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <META content="no-cache" http-equiv="pragma">
+    <META content="-1" http-equiv="expires">
+    <META content="text/html;charset=UTF-8" http-equiv="content-type">
+    <LINK href="problem-statement.css" rel="stylesheet" type="text/css">
+    <TITLE>There's Only One Bear Left</TITLE>
+    <SCRIPT type="text/x-mathjax-config">
+        MathJax.Hub.Config({
+          tex2jax: {inlineMath: [['$$$','$$$']], displayMath: [['$$$$$$','$$$$$$']]}
+        });
+        </SCRIPT>
+        <SCRIPT async="" src="https://polygon.codeforces.com/lib/MathJax/MathJax.js?config=TeX-MML-AM_CHTML" type="text/javascript">
+    </SCRIPT>
+</HEAD><BODY>
+    <DIV class="problem-statement"><DIV class="header"><DIV class="title">There's Only One Bear Left</DIV><DIV class="time-limit"><DIV class="property-title">time limit per test</DIV>1 second</DIV><DIV class="memory-limit"><DIV class="property-title">memory limit per test</DIV>256 megabytes</DIV><DIV class="input-file input-standard"><DIV class="property-title">input</DIV>standard input</DIV><DIV class="output-file output-standard"><DIV class="property-title">output</DIV>standard output</DIV></DIV><DIV class="legend"><P>All of the world leaders on Earth are under Dr. Morimoto's control, and when they meet tomorrow in special session, he shall be voted 'Master of the World.' His plan is foolproof, but just in case, he plans to eliminate the only organism capable of resisting him: the tardigrade, also known as the water bear.</P><P>The $$$n$$$ water bears know that Dr. Morimoto will try to kill them by increasing the temperature in their environments, but they've got a secret weapon: their cryptobiotic 'tun' state. By suspending their metabolism and forming a desiccated cyst, they become highly resistant to extreme temperatures, allowing the $$$i$$$-th water bear to withstand up to $$$h_i$$$ degrees Celsius.</P><P>Each water bear is located at position $$$(x_i, y_i)$$$. The water bears know that Dr. Morimoto can cause temperature increases $$$q$$$ times, with the $$$j$$$-th increase heating up the rectangle with lower left vertex $$$(a_j, b_j)$$$ and upper right vertex $$$(c_j, d_j)$$$ by some number of degrees Celsius. However, the value of this temperature increase is unknown to them, so the water bears are curious about, for each $$$w$$$ from $$$1$$$ to $$$n$$$, the value of $$$m$$$, the number of possible positive integer $$$t$$$ temperature increases that'll leave exactly $$$w$$$ water bears alive.</P></DIV><P></P><P></P><DIV class="input-specification"><DIV class="section-title">Input</DIV><P></P><P>The first line will contain integers $$$n$$$ and $$$q$$$, the number of water bears and temperature increases, respectively $$$(1 \le n, q \le 10^5)$$$.</P><P>The next $$$n$$$ lines will contain integers $$$x_i$$$, $$$y_i$$$, and $$$h_i$$$, the coordinates of the $$$i$$$-th water bear $$$(0 \le x_i, y_i \le 2 * 10^3)$$$ and the health of the $$$i$$$-th water bear $$$(1 \le h_i \le 10^9)$$$.</P><P>The following $$$q$$$ lines will contain integers $$$a_j$$$, $$$b_j$$$, $$$c_j$$$, and $$$d_j$$$, the coordinates of the lower left and upper right vertices of the heated rectangle $$$(0 \le a_i, b_i, c_i, d_i \le 2 * 10^3, a_i &lt; c_i, b_i &lt; d_i)$$$.</P></DIV><P></P><P></P><DIV class="output-specification"><DIV class="section-title">Output</DIV><P></P><P>For each $$$w$$$ from $$$1$$$ to $$$n$$$ in increasing order, output one integer per line denoting $$$m$$$, the number of valid $$$t$$$ that'll leave exactly $$$w$$$ water bears alive.</P></DIV><P></P><P></P><DIV class="sample-tests"><DIV class="section-title">Example</DIV><P></P><P></P><DIV class="sample-test"><DIV class="input"><DIV class="title">Input</DIV><PRE class="content" data-content="3 3
+2 1 3
+2 4 5
+4 2 4
+1 3 3 5
+2 2 4 4
+2 1 5 3
+">
+<DIV class="test-example-line test-example-line-even test-example-line-0">3 3</DIV><DIV class="test-example-line test-example-line-even test-example-line-0">2 1 3</DIV><DIV class="test-example-line test-example-line-even test-example-line-0">2 4 5</DIV><DIV class="test-example-line test-example-line-even test-example-line-0">4 2 4</DIV><DIV class="test-example-line test-example-line-even test-example-line-0">1 3 3 5</DIV><DIV class="test-example-line test-example-line-even test-example-line-0">2 2 4 4</DIV><DIV class="test-example-line test-example-line-even test-example-line-0">2 1 5 3</DIV></PRE></DIV><DIV class="output"><DIV class="title">Output</DIV><PRE class="content">
+0 1 1 </PRE></DIV></DIV></DIV><P></P><P></P><DIV class="note"><DIV class="section-title">Note</DIV><P></P><P>The first water bear is covered by exactly one rectangle, while the other two are covered by exactly two. With a temperature of 2, only the second water bear dies, while a temperature of 1 would leave all water bears alive.</P><P></P><CENTER> <IMG class="tex-graphics" src="df334a9df4692f9d9d0ddd5d977446878e7cf9e2.png"> </CENTER></DIV></DIV><P></P><P>  </P>
+
+</BODY></HTML>

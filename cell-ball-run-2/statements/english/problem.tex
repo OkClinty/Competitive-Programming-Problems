@@ -1,0 +1,24 @@
+\begin{problem}{Cell Ball Run}{standard input}{standard output}{1 second}{256 megabytes}
+
+In the epithelial tissue, the world's greatest competition is about to begin. Thousands of cells line up in a densely-packed sheet stacked over six hundred nanometers thick for a chance to line Dr. Vijayram's internal organs. Cells will have to endure grueling conditions, so each cell must be as fit as possible, as well as ensure its neighbors are as fit as possible.
+
+There are $n$ cells arranged in a line, where the $i$-th cell has a fitness score of $a_i$. The $i$-th cell can observe the $(i + 1)$-th cell (if it exists), and will induce apoptosis in its neighbor if $a_i > a_{i + 1}$, which is bad.
+
+The $\Sigma$ operator allows Dr. Vijayram to combine the contiguous subarray of cells with indices $l, l + 1, \dots, r$ into a single cell, such that its new fitness score is $\sum\limits_{i=l}^{r} a_i$. Dr. Vijayram wants to perform some (possibly none) $\Sigma$ operations so that the array $a$ is an increasing sequence after performing all operations. Determine the maximum possible final length of the array $a$.
+
+\InputFile
+The first line contains $n$, the number of cells ($2 \le n \le 10^5$).
+
+The second line contains $n$ integers $a_i$, the fitness scores of each cell ($1 \le a_i \le 10^9$).
+
+\OutputFile
+Return a single integer, the maximum possible final length of array $a$ such that $a$ is increasing after performing a series of $\Sigma$ operations.
+
+\Example
+
+\begin{example}
+\exmpfile{example.01}{example.01.a}%
+\end{example}
+
+\end{problem}
+

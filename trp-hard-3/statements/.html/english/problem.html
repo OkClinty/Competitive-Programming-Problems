@@ -1,0 +1,28 @@
+<HTML><HEAD><META http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <META content="no-cache" http-equiv="pragma">
+    <META content="-1" http-equiv="expires">
+    <META content="text/html;charset=UTF-8" http-equiv="content-type">
+    <LINK href="problem-statement.css" rel="stylesheet" type="text/css">
+    <TITLE>The Ross Program</TITLE>
+    <SCRIPT type="text/x-mathjax-config">
+        MathJax.Hub.Config({
+          tex2jax: {inlineMath: [['$$$','$$$']], displayMath: [['$$$$$$','$$$$$$']]}
+        });
+        </SCRIPT>
+        <SCRIPT async="" src="https://polygon.codeforces.com/lib/MathJax/MathJax.js?config=TeX-MML-AM_CHTML" type="text/javascript">
+    </SCRIPT>
+</HEAD><BODY>
+    <DIV class="problem-statement"><DIV class="header"><DIV class="title">The Ross Program</DIV><DIV class="time-limit"><DIV class="property-title">time limit per test</DIV>1 second</DIV><DIV class="memory-limit"><DIV class="property-title">memory limit per test</DIV>256 megabytes</DIV><DIV class="input-file input-standard"><DIV class="property-title">input</DIV>standard input</DIV><DIV class="output-file output-standard"><DIV class="property-title">output</DIV>standard output</DIV></DIV><DIV class="legend"><P>Cookie Monster and Elmo are playing a game on an $$$8 \times 8$$$ chessboard, but Cookie Monster is a prolific fraudster with a fake CS degree from MIT. The game is too hard for him, so Cookie Monster probably plans to cheat using a hidden vibrating device, but before this, he needs your help.</P><P>On each square of the board is a number $$$a_{ij}$$$. With one move, either player can increase the value of a single square $$$a_{ij}$$$ by $$$2$$$. First, Cookie Monster performs no more than $$$x$$$ moves on the board. Second, Elmo performs no more than $$$y$$$ moves on the board.</P><P>At the end of each of their turns, Cookie Monster's score is the number of $$$a_{ij}$$$ that are prime. Cookie Monster wants to maximize his score, while Elmo wants to minimize it. Determine the maximum score Cookie Monster can attain.</P></DIV><P></P><P></P><DIV class="input-specification"><DIV class="section-title">Input</DIV><P></P><P>The first line will contain two integers $$$x$$$ and $$$y$$$ ($$$0 \le x, y \le 64$$$).</P><P>The following $$$8$$$ lines will each contain $$$8$$$ integers $$$a_{ij}$$$ ($$$2 \le a_{ij} \le 10^{18}$$$).</P></DIV><P></P><P></P><DIV class="output-specification"><DIV class="section-title">Output</DIV><P></P><P>Output a single integer, the maximum possible attainable score for Ross if both players act optimally.</P></DIV><P></P><P></P><DIV class="sample-tests"><DIV class="section-title">Example</DIV><P></P><P></P><DIV class="sample-test"><DIV class="input"><DIV class="title">Input</DIV><PRE class="content" data-content="8 8
+2 3 4 5 6 7 8 9
+10 11 12 13 14 15 16 17
+18 19 20 21 22 23 24 25
+26 27 28 29 30 31 32 33
+34 35 36 37 38 39 40 41
+42 43 44 45 46 47 48 49
+50 51 52 53 54 55 56 57
+58 59 60 61 62 63 64 65
+">
+<DIV class="test-example-line test-example-line-even test-example-line-0">8 8</DIV><DIV class="test-example-line test-example-line-even test-example-line-0">2 3 4 5 6 7 8 9</DIV><DIV class="test-example-line test-example-line-even test-example-line-0">10 11 12 13 14 15 16 17</DIV><DIV class="test-example-line test-example-line-even test-example-line-0">18 19 20 21 22 23 24 25</DIV><DIV class="test-example-line test-example-line-even test-example-line-0">26 27 28 29 30 31 32 33</DIV><DIV class="test-example-line test-example-line-even test-example-line-0">34 35 36 37 38 39 40 41</DIV><DIV class="test-example-line test-example-line-even test-example-line-0">42 43 44 45 46 47 48 49</DIV><DIV class="test-example-line test-example-line-even test-example-line-0">50 51 52 53 54 55 56 57</DIV><DIV class="test-example-line test-example-line-even test-example-line-0">58 59 60 61 62 63 64 65</DIV></PRE></DIV><DIV class="output"><DIV class="title">Output</DIV><PRE class="content">
+9</PRE></DIV></DIV></DIV><P></P><P></P><DIV class="note"><DIV class="section-title">Note</DIV><P></P><P>There are $$$9$$$ valid numbers between $$$1$$$ and $$$64$$$ and exactly $$$8$$$ other numbers that are two away from a valid number. Cookie Monster can use his $$$8$$$ available moves to make these numbers valid, and Elmo will use his $$$8$$$ moves to remove some $$$8$$$ of them, leaving $$$9$$$ remaining.</P></DIV></DIV><P></P><P>  </P>
+
+</BODY></HTML>

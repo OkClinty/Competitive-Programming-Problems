@@ -1,0 +1,5 @@
+We can notice that the available seats for Person $i$ depends only on where everyone with a higher number sat. This motivates us to have people sit from highest to lowest order. 
+
+We can approach this problem with dynamic programming. Let $\text{dp}[i][j]$ be the number of ways to add the $i$ highest people so that there are $j$ valid places for the next highest person and at least $1$ invalid place. The lattermost condition ensures that there are exactly $2$ ways to increase $j$ or keep it the same: one on either side of the current valid range. 
+
+In other words, there is a contribution of $2 \text{dp}[i][j]$ for each $\text{dp}[i+1][j+\ell]$ for $0 \le \ell < k$. The number of ways to reduce $j$ by $1$ is $j - 2k$, so there is a contribution of $(j - 2k) \cdot \text{dp}[i][j]$ to $\text{dp}[i+1][j-1]$. We might try to transition to a state $\text{dp}[i+1][j+\ell]$ where $i + 1 + j + \ell \ge n$, which means that now all remaining places are valid for future people. This contributes $(n-i-1)! \cdot \text{dp}[i+1][j+\ell]$ to our final answer, and we can ignore it in our subsequent transitions.

@@ -1,0 +1,30 @@
+\begin{problem}{Cookie Monster's Game Show}{standard input}{standard output}{1 second}{256 megabytes}
+
+Avnith is feeling way too skibidi from that last sussy sigma grindset problem. Blud finna start looksmaxxing like an impostor and lose his Ohio social credits if he doesn't eat a whole bag of bussing cookies no cap. Bro really thinks he gonna get past the alpha cookie guard Avni, who'll try to fanum tax him with a delulu diversion. 
+
+Avni yaps about yeeting the only bag of fire cookies in a random door in a hall of $n$ orz doors. $m$ of bozo doors are painted red, and the other NPC doors are blue. Whilst mewing, Avni cooks open $r$ red doors and $b$ blue doors, then has Avnith use his aura to pick a door. The rizzler wants to know if either door color is more skibidi for getting cookies or if lil bro should just put the fries in the bag because it doesn't matter.
+
+
+Translation:
+
+A bag of cookies is randomly hidden behind one of $n$ doors. $m$ of the doors are red while the remaining are blue. Avni, knowing where the bag is hidden, chooses to open $r$ red doors and $b$ blue doors which she knows doesn't contain the bag. Avnith will then have to choose a color: either red or blue. From the set of closed doors with the color he selected, a random door will be opened. Avnith wants to know: is he more likely, less likely, or equally likely to get the bag of cookies if he chooses red versus blue.
+
+\InputFile
+The first line of the input will contain $t$ ($1 \le t \le 5 \cdot 10^4$) "--- the number of test cases.
+
+The first line of each test case contains integers $n$, $m$, $r$, and $b$ ($1 \leq n \leq 10^9$, $1 \leq m < n$, $0 \leq r < m$, $0 \le b < n - m$).
+
+\OutputFile
+For each test case, output $1$ if Avnith is more likely, $0$ if he is equally likely, or $-1$ if he is less likely to get a bag of cookies if he chooses an unopened red door versus a blue door.
+
+\Example
+
+\begin{example}
+\exmpfile{example.01}{example.01.a}%
+\end{example}
+
+\Note
+For the first test case, imagine the cookies are behind an arbitrary door $x$. Randomly coloring doors, there's a $\frac{1}{3}$ chance of door $x$ being blue and a $\frac{2}{3}$ chance of door $x$ being red. After opening a red door guaranteed not to contain the bag of cookies, there's a greater chance the cookies are behind the other red door.
+
+\end{problem}
+

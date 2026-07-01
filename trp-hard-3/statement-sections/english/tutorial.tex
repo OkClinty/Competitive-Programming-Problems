@@ -1,0 +1,3 @@
+In this variation, a few critical details have been changed. We see that Elmo's can still make a number no longer "valid" in exactly one move using Fermat's Theorem on Sums of Two Squares.
+
+Using the same logic from the easy variant, and combining our intuition from the aforementioned theorem, our main hurdle is determining quickly whether a very large number is prime. We use the deterministic variant of the Miller Rabin algorithm to overcome this. This algorithm is supported by a binary exponentiation algorithm, as well as utilizes 128-bit integers to avoid overflow with the scale of our grid's values. Besides this, we conduct a greedy and sorting approach as detailed previously.

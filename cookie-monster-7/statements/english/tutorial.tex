@@ -1,0 +1,19 @@
+\begin{tutorial}{Cookie Monster's Game Show}
+
+\providecommand{\url}[1]{\underline{\texttt{#1}}}
+
+This problem is based on the Monty Hall problem. If you aren't familiar with that, feel free to learn about that first.
+
+Consider the bag of cookies: there's a $\frac{m}{n}$ chance that it's behind a red door and a $\frac{n - m}{n}$ chance that it's behind a blue door. Furthermore, after opening $r$ red doors and $b$ blue doors, choosing an unopened red door gives a $\frac{1}{m - r}$ chance of finding the cookies if it's behind a red door, and likewise a $\frac{1}{n - m - b}$ if it's behind a blue door. Thus, there's a $\frac{m}{n(m - r)}$ of finding the cookies by choosing a red door and a $\frac{n - m}{n(n - m - b)}$ chance of finding the cookies by choosing a blue door. 
+
+Comparing $\frac{m}{n(m - r)}$ and $\frac{n - m}{n(n - m - b)}$ is the same as comparing $m(n - m - b)$ and $(n - m)(m - r)$, so the answer is $1$ if $m(n - m - b) > (n - m)(m - r)$, $-1$ if $m(n - m - b) < (n - m)(m - r)$, and $0$ if they're equal. \\ \\
+
+\textbf{Code (C++)}
+
+\url{https://ide.usaco.guide/O9\_wvb96p\_8Tr\_-bFFo} \\ \\
+
+\textbf{Resources}
+
+\url{https://en.wikipedia.org/wiki/Monty\_Hall\_problem} \\ \\
+
+\end{tutorial}

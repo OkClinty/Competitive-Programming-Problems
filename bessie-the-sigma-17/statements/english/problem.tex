@@ -1,0 +1,30 @@
+\begin{problem}{Cookie Monster is Sigma (Easy Version)}{standard input}{standard output}{2 seconds}{256 megabytes}
+
+\textbf{This is the easy version of the problem. The only differences between the two versions are the constraints on $n$ and $k$ as well as the time limit.}
+
+At the annual Monster Convention, there are $n$ monsters present numbered from $1$ to $n$, with Cookie Monster assigned number $n$. These monsters convene at a circular table with $n$ seats. Given a value of $k$, a monster is considered \textit{mogged} if another monster assigned a higher number is sitting up to $k$ seats away. 
+
+If the $n$ monsters randomly sit in one of the $n$ seats such that no two monsters share a seat, find the probability, modulo $998\,244\,353$, that every monster except Cookie Monster is \textit{mogged}, making Cookie Monster the Sigma.
+
+\InputFile
+The first line of the input contains integers $n$ and $k$ ($1 \le k < n \le 1000$).
+
+\OutputFile
+Output the probability of every monster except Cookie Monster being \textit{mogged}, modulo $998\,244\,353$.
+
+Formally, let $M = 998\,244\,353$. It can be shown that the answer can be expressed as an irreducible fraction $\frac{p}{q}$, where $p$ and $q$ are integers and $q \ne 0 \mod M$. Output the integer equal to $p \times q^{-1} \mod M$.
+
+\Examples
+
+\begin{example}
+\exmpfile{example.01}{example.01.a}%
+\exmpfile{example.02}{example.02.a}%
+\end{example}
+
+\Note
+In the first sample test, the answer is $\frac{2}{3}$ as the only arrangement where a monster avoids being \textit{mogged} is when Cookie Monster and monster number $3$ are in opposite seats.
+
+In the second sample test, the answer is $\frac{1}{4}$.
+
+\end{problem}
+

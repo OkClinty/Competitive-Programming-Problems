@@ -1,0 +1,17 @@
+<HTML><HEAD><META http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <META content="no-cache" http-equiv="pragma">
+    <META content="-1" http-equiv="expires">
+    <META content="text/html;charset=UTF-8" http-equiv="content-type">
+    <LINK href="problem-statement.css" rel="stylesheet" type="text/css">
+    <TITLE>Trolley Problem</TITLE>
+    <SCRIPT type="text/x-mathjax-config">
+        MathJax.Hub.Config({
+          tex2jax: {inlineMath: [['$$$','$$$']], displayMath: [['$$$$$$','$$$$$$']]}
+        });
+        </SCRIPT>
+        <SCRIPT async="" src="https://polygon.codeforces.com/lib/MathJax/MathJax.js?config=TeX-MML-AM_CHTML" type="text/javascript">
+    </SCRIPT>
+</HEAD><BODY>
+    <DIV class="problem-statement"><DIV class="header"><DIV class="title">Trolley Problem</DIV></DIV><DIV class="tutorial"><P></P><P>Based on its properties, we find that the full trolley path resembles a tree rooted at special point $$$1$$$. We can create an array where each element corresponds to a node in the the tree. Then, run DFS starting from node $$$1$$$ and repeatedly update each newly found node's array value with the sum of the originating node's array value and the value of the connecting path (i.e. the number of tied down civilians). It's guaranteed from the properties of a tree that each node will be visited exactly once if each connecting path is only traversed once. </P><P>Create a second array composed of the values of the leaves of the tree, which are the ends of each trolley path and contain the number of killed civilians along a certain path. By sorting the array, we can find the sum of possibly killed civilians (to determine total civilian count). Then, for each query, we binary search for the number of values less than or equal to the sum minus the queried amount, which finds at least how many possibilities leave a certain number of people dead. This gives us an $$$O(n + q \log n)$$$ solution.     </P><P><SPAN class="tex-font-style-bf">Code (C++)</SPAN></P><P><A>https://ide.usaco.guide/O9_xsIKkfIPvWB1WRXj</A>    </P></DIV></DIV>   
+
+</BODY></HTML>

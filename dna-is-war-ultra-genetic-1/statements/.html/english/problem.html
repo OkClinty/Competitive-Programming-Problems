@@ -1,0 +1,43 @@
+<HTML><HEAD><META http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <META content="no-cache" http-equiv="pragma">
+    <META content="-1" http-equiv="expires">
+    <META content="text/html;charset=UTF-8" http-equiv="content-type">
+    <LINK href="problem-statement.css" rel="stylesheet" type="text/css">
+    <TITLE>DNA is War: Ultra Genetic</TITLE>
+    <SCRIPT type="text/x-mathjax-config">
+        MathJax.Hub.Config({
+          tex2jax: {inlineMath: [['$$$','$$$']], displayMath: [['$$$$$$','$$$$$$']]}
+        });
+        </SCRIPT>
+        <SCRIPT async="" src="https://polygon.codeforces.com/lib/MathJax/MathJax.js?config=TeX-MML-AM_CHTML" type="text/javascript">
+    </SCRIPT>
+</HEAD><BODY>
+    <DIV class="problem-statement"><DIV class="header"><DIV class="title">DNA is War: Ultra Genetic</DIV><DIV class="time-limit"><DIV class="property-title">time limit per test</DIV>1 second</DIV><DIV class="memory-limit"><DIV class="property-title">memory limit per test</DIV>256 megabytes</DIV><DIV class="input-file input-standard"><DIV class="property-title">input</DIV>standard input</DIV><DIV class="output-file output-standard"><DIV class="property-title">output</DIV>standard output</DIV></DIV><DIV class="legend"><P>After years of retirement, Dr. Morimoto is left unsure where his relationship with DNA stands. The troubling uncertainty of whether he can be considered an official scientist unleashes newfound problems as he struggles to sort out his feelings about DNA.</P><P>A DNA strand can be described as a string of characters "A", "T", "C", and "G". Dr. Morimoto has two circular strands of DNA, each of length $$$n$$$, which he intends to combine together into one piece. Typically, DNA consists of the complementary base pairs $$$A-T$$$ and $$$C-G$$$ (order doesn't matter), so Dr. Morimoto would like to maximize the number of these pairs. At the same time, however, there are $$$k$$$ bad pairs which he'd like to avoid at all cost.</P><P>In particular, let Dr. Morimoto have strings $$$x$$$ and $$$y$$$ describing two strands of DNA. After performing a cyclic shift of any length on $$$y$$$, Dr. Morimoto would like to maximize the sum of locations $$$i$$$ where $$$x_i = A \;\&amp;\; y_i = T$$$, $$$x_i = T \;\&amp;\; y_i = A$$$, $$$x_i = C \;\&amp;\; y_i = G$$$, or $$$x_i = G \;\&amp;\; y_i = C$$$. At the same time, there cannot exist any indices $$$j$$$ such that $$$x_j = b_{l_1} \;\&amp;\; y_j = b_{l_2}$$$, where $$$b_l$$$ denotes the $$$l$$$-th bad pair. Find the maximum number of complementary base pairs under this condition.</P></DIV><P></P><P></P><DIV class="input-specification"><DIV class="section-title">Input</DIV><P></P><P>The first line contains $$$n$$$, the length of DNA strands ($$$2 \le n \le 10^5$$$).</P><P>The second and third lines contain $$$x$$$ and $$$y$$$ respectively, strings denoting each strand of DNA.</P><P>The fourth line contains $$$k$$$, the number of bad pairs ($$$0 \le k \le 8$$$).</P><P>The following $$$k$$$ lines contain two characters (separated by a space) $$$b_{i_1}$$$ and $$$b_{i_2}$$$, the $$$i$$$-th bad characters for $$$x$$$ and $$$y$$$ respectively.</P></DIV><P></P><P></P><DIV class="output-specification"><DIV class="section-title">Output</DIV><P></P><P>Output a single integer, the maximum number of complementary base pairs.</P></DIV><P></P><P></P><DIV class="sample-tests"><DIV class="section-title">Examples</DIV><P></P><P></P><DIV class="sample-test"><DIV class="input"><DIV class="title">Input</DIV><PRE class="content" data-content="5
+ATCGG
+TAGCC
+1
+C G
+">
+<DIV class="test-example-line test-example-line-even test-example-line-0">5</DIV><DIV class="test-example-line test-example-line-even test-example-line-0">ATCGG</DIV><DIV class="test-example-line test-example-line-even test-example-line-0">TAGCC</DIV><DIV class="test-example-line test-example-line-even test-example-line-0">1</DIV><DIV class="test-example-line test-example-line-even test-example-line-0">C G</DIV></PRE></DIV><DIV class="output"><DIV class="title">Output</DIV><PRE class="content">
+1
+</PRE></DIV><DIV class="input"><DIV class="title">Input</DIV><PRE class="content" data-content="5
+AAACA
+TTTTG
+3
+A A
+C C
+T A
+">
+<DIV class="test-example-line test-example-line-even test-example-line-0">5</DIV><DIV class="test-example-line test-example-line-even test-example-line-0">AAACA</DIV><DIV class="test-example-line test-example-line-even test-example-line-0">TTTTG</DIV><DIV class="test-example-line test-example-line-even test-example-line-0">3</DIV><DIV class="test-example-line test-example-line-even test-example-line-0">A A</DIV><DIV class="test-example-line test-example-line-even test-example-line-0">C C</DIV><DIV class="test-example-line test-example-line-even test-example-line-0">T A</DIV></PRE></DIV><DIV class="output"><DIV class="title">Output</DIV><PRE class="content">
+5
+</PRE></DIV><DIV class="input"><DIV class="title">Input</DIV><PRE class="content" data-content="3
+AAA
+TTT
+1
+A T
+">
+<DIV class="test-example-line test-example-line-even test-example-line-0">3</DIV><DIV class="test-example-line test-example-line-even test-example-line-0">AAA</DIV><DIV class="test-example-line test-example-line-even test-example-line-0">TTT</DIV><DIV class="test-example-line test-example-line-even test-example-line-0">1</DIV><DIV class="test-example-line test-example-line-even test-example-line-0">A T</DIV></PRE></DIV><DIV class="output"><DIV class="title">Output</DIV><PRE class="content">
+0
+</PRE></DIV></DIV></DIV></DIV><P></P><P>  </P>
+
+</BODY></HTML>

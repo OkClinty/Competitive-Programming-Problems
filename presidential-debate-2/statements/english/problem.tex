@@ -1,0 +1,34 @@
+\begin{problem}{Presidential Debate}{standard input}{standard output}{1 second}{256 megabytes}
+
+Harry and Trudy are in a heated presidential debate, and you're the moderator. The debate is $n$ minutes long, and you know the following information for each minute: whether Harry can speak and whether Trudy can speak. Thus, the $i$-th minute has four possible options:
+
+1. Harry and Trudy both cannot speak.
+2. Only Harry can speak.
+3. Only Trudy can speak.
+4. Both Harry and Trudy can speak.
+
+During each minute, either nobody will speak or exactly one of the candidates (who can speak) will speak. As moderator, you want to find the minimum number of minutes where nobody speaks. The limitation, however, is that you don't want the same person to speak on two consecutive days, so neither Harry nor Trudy can't speak twice in a row.
+
+\InputFile
+The first line contains a positive integer $n$ ($1 \le n \le 100$) - the length of the debate in minutes.
+
+The second line contains the sequence of integers $a_1$, $a_2$, ..., $a_n$ ($0 \le a_i \le 3$) separated by space, where:
+
+$a_i$ equals $0$, on the $i$-th minute of the debate, Harry and Trudy both cannot speak.
+$a_i$ equals $1$, on the $i$-th minute of the debate, only Harry can speak.
+$a_i$ equals $2$, on the $i$-th minute of the debate, only Trudy can speak.
+$a_i$ equals $3$, on the $i$-th minute of the debate, both Harry and Trudy can speak.
+
+\OutputFile
+Print the minimum possible number of minutes on which nobody will speak. Recall that neither presidential candidate can speak on any two consecutive minutes.
+
+
+\Note
+In the first test, Harry can speak on minute 1 and Trucy can speak on minute 3. Thus, they will be silent for only 2 days.
+
+In the second test, Harry should speak on minutes 1, 3, 5, and 7, and in all other minutes, Trucy should speak. Then, nobody will ever not be speaking.
+
+In the third test, Harry can speak on either day 1 or 2, where he cannot speak on the other minute because of the limitation. So, 1 minute will be silent.
+
+\end{problem}
+

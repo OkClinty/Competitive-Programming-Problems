@@ -1,0 +1,22 @@
+<HTML><HEAD><META http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <META content="no-cache" http-equiv="pragma">
+    <META content="-1" http-equiv="expires">
+    <META content="text/html;charset=UTF-8" http-equiv="content-type">
+    <LINK href="problem-statement.css" rel="stylesheet" type="text/css">
+    <TITLE>DNA is War</TITLE>
+    <SCRIPT type="text/x-mathjax-config">
+        MathJax.Hub.Config({
+          tex2jax: {inlineMath: [['$$$','$$$']], displayMath: [['$$$$$$','$$$$$$']]}
+        });
+        </SCRIPT>
+        <SCRIPT async="" src="https://polygon.codeforces.com/lib/MathJax/MathJax.js?config=TeX-MML-AM_CHTML" type="text/javascript">
+    </SCRIPT>
+</HEAD><BODY>
+    <DIV class="problem-statement"><DIV class="header"><DIV class="title">DNA is War</DIV><DIV class="time-limit"><DIV class="property-title">time limit per test</DIV>1 second</DIV><DIV class="memory-limit"><DIV class="property-title">memory limit per test</DIV>256 megabytes</DIV><DIV class="input-file input-standard"><DIV class="property-title">input</DIV>standard input</DIV><DIV class="output-file output-standard"><DIV class="property-title">output</DIV>standard output</DIV></DIV><DIV class="legend"><P>The elite members of the scientific community continue their competitive day-to-day antics. Lead scientist Jasmine clashes daily against the nefarious Rachel, each fighting tooth and nail to trick the other into failing their scientific experiments.</P><P>Jasmine had a DNA sequence $$$s$$$ of length $$$|s|$$$ numbered from $$$1$$$ to $$$|s|$$$ which could be described as a string of characters 'A', 'T', 'C', and 'G". In order to ruin her experiments, Rachel snuck into her lab and made $$$n$$$ changes to her DNA sequence, where the $$$i$$$-th had her swap the first $$$a_i$$$ characters with the last $$$a_i$$$ characters. Luckily, Rachel always writes down her methods, even when sabotaging others, and Jasmine has found her notebook listing each $$$a_i$$$ sequentially.</P><P>Specifically, for each $$$j$$$ from $$$1$$$ to $$$a_i$$$, Rachel swapped the values of $$$s_j$$$ and $$$s_{|s| - j + 1}$$$; it is guaranteed that $$$2a_i \le |s|$$$. Given the altered DNA sequence string $$$d$$$, help Jasmine reconstruct her original sequence $$$s$$$.</P></DIV><P></P><P></P><DIV class="input-specification"><DIV class="section-title">Input</DIV><P></P><P>The first line contains an integer $$$n$$$, the number of changes made ($$$1 \le n \le 10^5$$$).</P><P>The next line contains string $$$s$$$ of length $$$|s|$$$ composed of characters from the set {'A', 'T', 'C', 'G'} ($$$2 \le |s| \le 10^5$$$).</P><P>The third line contains a list of integers $$$a_1, a_2, \dots, a_n$$$, each describing a change made by Rachel ($$$1 \le a_i \le \frac{|s|}{2}$$$).</P></DIV><P></P><P></P><DIV class="output-specification"><DIV class="section-title">Output</DIV><P></P><P>Output the reconstructed DNA sequence as a string on a single line.</P></DIV><P></P><P></P><DIV class="sample-tests"><DIV class="section-title">Example</DIV><P></P><P></P><DIV class="sample-test"><DIV class="input"><DIV class="title">Input</DIV><PRE class="content" data-content="5
+AATTCCGG
+4 1 2 2 3
+">
+<DIV class="test-example-line test-example-line-even test-example-line-0">5</DIV><DIV class="test-example-line test-example-line-even test-example-line-0">AATTCCGG</DIV><DIV class="test-example-line test-example-line-even test-example-line-0">4 1 2 2 3</DIV></PRE></DIV><DIV class="output"><DIV class="title">Output</DIV><PRE class="content">
+GATCTCGA</PRE></DIV></DIV></DIV><P></P><P></P><DIV class="note"><DIV class="section-title">Note</DIV><P></P><P>In the first test case, if "GATCTCGA" was the original DNA string, swapping the first four characters with the last four characters in the first operation, swapping the first character and last character in the second, then performing all additional swaps gives us "AATTCCGG".</P></DIV></DIV><P></P><P>  </P>
+
+</BODY></HTML>

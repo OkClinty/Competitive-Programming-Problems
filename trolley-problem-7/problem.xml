@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<problem revision="7" short-name="trolley-problem" url="https://polygon.codeforces.com/p4yNGad/okclinty/trolley-problem">
+    <names>
+        <name language="english" value="Trolley Problem"/>
+    </names>
+    <statements>
+        <statement charset="UTF-8" language="english" mathjax="true" path="statements/english/problem.tex" type="application/x-tex"/>
+        <statement charset="UTF-8" language="english" mathjax="true" path="statements/.html/english/problem.html" type="text/html"/>
+        <statement language="english" path="statements/.pdf/english/problem.pdf" type="application/pdf"/>
+    </statements>
+    <tutorials>
+        <tutorial charset="UTF-8" language="english" mathjax="true" path="statements/english/tutorial.tex" type="application/x-tex"/>
+        <tutorial charset="UTF-8" language="english" mathjax="true" path="statements/.html/english/tutorial.html" type="text/html"/>
+        <tutorial language="english" path="statements/.pdf/english/tutorial.pdf" type="application/pdf"/>
+    </tutorials>
+    <judging cpu-name="Intel(R) Core(TM) i3-8100 CPU @ 3.60GHz" cpu-speed="3600" input-file="" output-file="" run-count="1">
+        <testset name="tests">
+            <time-limit>1000</time-limit>
+            <memory-limit>268435456</memory-limit>
+            <test-count>10</test-count>
+            <input-path-pattern>tests/%02d</input-path-pattern>
+            <answer-path-pattern>tests/%02d.a</answer-path-pattern>
+            <tests>
+                <test description="Example Test" method="manual" sample="true"/>
+                <test cmd="trolley_stress -n 1 -max-c 1000000000 -q 100000 -min-x 1 -max-x 1000000000" method="generated"/>
+                <test cmd="trolley_stress -n 100 -max-c 100 -q 100 -min-x 4400 -max-x 5000" method="generated"/>
+                <test cmd="trolley_stress -n 100 -max-c 1000 -q 100 -min-x 44000 -max-x 50000" method="generated"/>
+                <test cmd="trolley_stress -n 1000 -max-c 10000 -q 1000 -min-x 4900000 -max-x 5000000" method="generated"/>
+                <test cmd="trolley_stress -n 1000 -max-c 100000 -q 1000 -min-x 49000000 -max-x 50000000" method="generated"/>
+                <test cmd="trolley_stress -n 10000 -max-c 1000000 -q 10000 -min-x 4960000000 -max-x 4975000000" method="generated"/>
+                <test cmd="trolley_stress -n 10000 -max-c 10000000 -q 10000 -min-x 49600000000 -max-x 49750000000" method="generated"/>
+                <test cmd="trolley_stress -n 100000 -max-c 100000000 -q 100000 -min-x 4960000000000 -max-x 4975000000000" method="generated"/>
+                <test cmd="trolley_stress -n 100000 -max-c 1000000000 -q 100000 -min-x 49600000000000 -max-x 49750000000000" method="generated"/>
+            </tests>
+        </testset>
+    </judging>
+    <files>
+        <resources>
+            <file path="files/olymp.sty"/>
+            <file path="files/problem.tex"/>
+            <file path="files/statements.ftl"/>
+            <file path="files/testlib.h" type="h.g++"/>
+            <file path="files/tutorial.tex"/>
+        </resources>
+        <executables>
+            <executable>
+                <source path="files/trolley_stress.cpp" type="cpp.g++17"/>
+                <binary path="files/trolley_stress.exe" type="exe.win32"/>
+            </executable>
+            <executable>
+                <source path="files/trolley_validator.cpp" type="cpp.g++17"/>
+                <binary path="files/trolley_validator.exe" type="exe.win32"/>
+            </executable>
+        </executables>
+    </files>
+    <assets>
+        <checker name="std::ncmp.cpp" type="testlib">
+            <source path="files/check.cpp" type="cpp.g++17"/>
+            <binary path="check.exe" type="exe.win32"/>
+            <copy path="check.cpp"/>
+            <testset>
+                <test-count>0</test-count>
+                <input-path-pattern>files/tests/checker-tests/%02d</input-path-pattern>
+                <output-path-pattern>files/tests/checker-tests/%02d.o</output-path-pattern>
+                <answer-path-pattern>files/tests/checker-tests/%02d.a</answer-path-pattern>
+                <tests/>
+            </testset>
+        </checker>
+        <validators>
+            <validator>
+                <source path="files/trolley_validator.cpp" type="cpp.g++17"/>
+                <binary path="files/trolley_validator.exe" type="exe.win32"/>
+                <testset>
+                    <test-count>4</test-count>
+                    <input-path-pattern>files/tests/validator-tests/%02d</input-path-pattern>
+                    <tests>
+                        <test verdict="valid"/>
+                        <test verdict="invalid"/>
+                        <test verdict="invalid"/>
+                        <test verdict="invalid"/>
+                    </tests>
+                </testset>
+            </validator>
+        </validators>
+        <solutions>
+            <solution tag="accepted">
+                <source path="solutions/avnith.cpp" type="cpp.gcc13-64-winlibs-g++20"/>
+                <binary path="solutions/avnith.exe" type="exe.win32"/>
+            </solution>
+            <solution tag="main">
+                <source path="solutions/trolley_solution.cpp" type="cpp.g++17"/>
+                <binary path="solutions/trolley_solution.exe" type="exe.win32"/>
+            </solution>
+        </solutions>
+    </assets>
+    <properties>
+        <property name="tests-wellformed" value="true"/>
+    </properties>
+    <stresses>
+        <stress-count>0</stress-count>
+        <stress-path-pattern>stresses/%03d</stress-path-pattern>
+        <list/>
+    </stresses>
+    <tags>
+        <tag value="binary search"/>
+        <tag value="data structures"/>
+        <tag value="dfs and similar"/>
+        <tag value="implementation"/>
+        <tag value="sortings"/>
+        <tag value="trees"/>
+    </tags>
+</problem>
